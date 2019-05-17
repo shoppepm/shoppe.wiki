@@ -11,3 +11,5 @@ Create a folder with the name of your architecture, then in that folder create a
 Then, in your newly created package directory, make the shoppepkg file. Now you have to fill in the important info. Use [this file](https://raw.githubusercontent.com/knuxify/shoppe-repos/master/all/shoppe/shoppepkg) as a template.
 
 Assuming you filled the template properly and you added your repository, you should now be able to install the package.
+
+To create a prebuilt package, pass the +pm switch to Shoppe, then move the prebuilt package to your package directory and rename it to ``content.tar.gz``.
