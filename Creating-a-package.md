@@ -4,7 +4,12 @@ Shoppe stores package information in a file named ``shoppepkg``. This file acts 
 
 To make a package, make your own local repository (see link at the beggining of this page) for testing.
 
-Next, you have to decide which architecture your package is for. If it is architecture independent, the architecture will be ``all``. **TODO: Which architectures are available? The default arch is x86_64, and an architecture detection system is in the works.**
+Next, you have to decide which architecture your package is for.
+
+- If it is architecture independent, or available for all architectures, the architecture will be ``all``.
+  * Note: If your package requires separate prebuilt files for each architecture, put ``archdependent="true"`` in your shoppepkg.
+- If it only works on certain architectures, the architecture will be the same as its name in the ``uname -m`` output.
+  * Note: 32x (i*86) is automatically set to ``i686``.
 
 Create a folder with the name of your architecture, then in that folder create a folder named just like your package. If your package supports multiple architectures, make multiple folders like that.
 
