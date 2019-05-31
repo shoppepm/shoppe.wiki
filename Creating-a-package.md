@@ -1,4 +1,4 @@
-*See also: [Creating and using your own repository](Creating-and-using-your-own-repository.md)*
+*See also: [[Creating and using your own repository]]*
 
 Shoppe stores package information in a file named ``shoppepkg``. This file acts simmilarily to Alpine's ``APKBUILD`` or Arch's ``PKGBUILD``	- it contains the build and installation instructions, but not the package data itself.
 

@@ -1,4 +1,4 @@
-**See also: [Creating a package](Creating-a-package.md)**
+**See also: [[Creating a package]]**
 
 Shoppe currently makes it possible to use two types of repositories: GitHub repositories and local repositories.
 
