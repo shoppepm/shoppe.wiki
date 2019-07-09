@@ -2,7 +2,10 @@
 
 Shoppe currently makes it possible to use two types of repositories: GitHub repositories and local repositories.
 
-Each repository contains folders for each architecture. These architecture folders have subfolders that contain package information.
+Each repository contains separate folders for each package. These directories have two files inside of them:
+
+- ``content.tar.gz`` is the prebuild content file.
+- ``shoppepkg`` is the file that stores all of the information about the package (see [[Creating a package]])
 
 To add a repository, add it to the repository file, located by default in ``~/.config/shoppe/repos``.
 
